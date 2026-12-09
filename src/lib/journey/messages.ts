@@ -37,6 +37,11 @@ export type MessageFieldKey<E extends EntityKey> = E extends keyof MessageFields
 
 export const REQUIRED_MESSAGES: { [E in EntityKey]?: Partial<Record<MessageFieldKey<E>, string>> } = {
   // <custom:messages>
+  instrumente: { instrument_name: "Bitte den Namen des Instruments eingeben.", mindestalter: "Bitte das Mindestalter eingeben." },
+  lehrkraefte: { lehrkraft_vorname: "Bitte den Vornamen eingeben.", lehrkraft_nachname: "Bitte den Nachnamen eingeben.", unterrichtete_instrumente: "Bitte mindestens ein Instrument auswählen." },
+  probestundenzeiten: { lehrkraft: "Bitte eine Lehrkraft auswählen.", wochentag: "Bitte den Wochentag wählen.", beginn: "Bitte die Beginnzeit eingeben.", ende: "Bitte die Endzeit eingeben." },
+  ferien_und_feiertage: { bezeichnung: "Bitte eine Bezeichnung eingeben.", startdatum: "Bitte das erste Datum wählen.", enddatum: "Bitte das letzte Datum wählen." },
+  probestunden_buchen: { instrument: "Bitte ein Instrument auswählen.", lehrkraft: "Bitte eine Lehrkraft auswählen.", termin: "Bitte einen Termin wählen.", schueler_vorname: "Bitte den Vornamen des Schülers eingeben.", schueler_nachname: "Bitte den Nachnamen des Schülers eingeben.", geburtsdatum: "Bitte das Geburtsdatum wählen.", vorkenntnisse: "Bitte die Vorkenntnisse wählen.", email: "Bitte die E-Mail-Adresse eingeben.", telefon: "Bitte die Telefonnummer eingeben." },
   // </custom:messages>
 };
 
