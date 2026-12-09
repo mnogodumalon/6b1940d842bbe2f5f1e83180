@@ -1,0 +1,41 @@
+{
+  "entities": {
+    "Instrumente": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Datumspaare oder Preisfelder, daher keine Formeln und keine sinnvollen Standardwerte."
+    },
+    "Lehrkräfte": {
+      "placeholders_set": 4,
+      "defaults_keys": [
+        "aktiv"
+      ],
+      "computed_keys": [],
+      "reason": "Stammdaten der Lehrkräfte ohne Datums- oder Zahlenfelder, daher keine Formel; Instrumente sind eine Mehrfachauswahl."
+    },
+    "Probestundenzeiten": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da Beginn und Ende Textfelder sind und keine numerische Berechnung möglich ist."
+    },
+    "Ferien und Feiertage": {
+      "placeholders_set": 3,
+      "defaults_keys": [
+        "startdatum",
+        "enddatum"
+      ],
+      "computed_keys": [
+        "_ferien_dauer_tage"
+      ],
+      "reason": "Startdatum und Enddatum bilden ein Datumspaar, daher wird die Dauer in Tagen als virtueller Wert für die Zusammenfassung berechnet; es gibt weder Preis noch Dauerfeld."
+    },
+    "Probestunden buchen": {
+      "placeholders_set": 10,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da nur ein Termin statt eines Datumspaares vorliegt und die Instrument-Werte (Mindestalter, Dauer) keine sinnvolle Berechnung ergeben."
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "pages": {
+    "en": {
+      "Alle Probestunden sind nachverfolgt — kein Vertrag offen.": "All trial lessons are followed up — no contract pending.",
+      "Als Nächstes: {0} bei {1} am {2}.": "Next: {0} with {1} on {2}.",
+      "Als stattgefunden markiert": "Marked as took place",
+      "Ferien eintragen": "Add holidays",
+      "Hat stattgefunden": "Took place",
+      "Heute kommen {0} zur Probestunde.": "{0} coming to a trial lesson today.",
+      "Keine kommende Probestunde gebucht.": "No upcoming trial lesson booked.",
+      "Kommende Probestunden": "Upcoming trial lessons",
+      "Lehrkraft": "Teacher",
+      "Noch keine Probestunde gebucht — der Buchungslink wartet auf die ersten Interessierten.": "No trial lesson booked yet — the booking link is waiting for the first prospects.",
+      "Ohne Namen": "Unnamed",
+      "Probestunde eintragen": "Add trial lesson",
+      "Probestunde hat stattgefunden": "Trial lesson took place",
+      "Probestunden je Lehrkraft": "Trial lessons per teacher",
+      "Stattgefunden, ohne Vertrag": "Took place, no contract",
+      "Vertrag abgeschlossen": "Contract signed",
+      "Vertrag eingetragen": "Contract recorded",
+      "Vertrag offen": "Contract pending",
+      "Vertragsquote": "Contract rate",
+      "{0} — Probestunde hat stattgefunden": "{0} — Trial lesson took place",
+      "{0} — Probestunde war schon, bitte noch markieren.": "{0} — Trial lesson already happened, please mark it.",
+      "{0} — Vertrag abgeschlossen": "{0} — Contract signed",
+      "— Probestunde bei {0} am {1} ist vorbei und noch nicht markiert.": "— Trial lesson with {0} on {1} is over and not yet marked.",
+      "— Probestunden sind vorbei und noch nicht markiert, zuerst am {0}.": "— Trial lessons are over and not yet marked, earliest on {0}.",
+      "✓ Vertrag": "✓ Contract"
+    }
+  },
+  "v": 1
+}

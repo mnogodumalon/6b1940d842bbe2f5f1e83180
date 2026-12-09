@@ -1,0 +1,36 @@
+{
+  "InstrumenteDialog.tsx": {
+    "instrument_name": "z. B. Klavier, Gitarre",
+    "mindestalter": "z. B. 6",
+    "dauer_minuten": "z. B. 30"
+  },
+  "LehrkraefteDialog.tsx": {
+    "lehrkraft_vorname": "z. B. Anna",
+    "lehrkraft_nachname": "z. B. Schneider",
+    "lehrkraft_email": "z. B. anna@musikschule.de",
+    "unterrichtete_instrumente": "Welche Instrumente?"
+  },
+  "ProbestundenzeitenDialog.tsx": {
+    "lehrkraft": "Welche Lehrkraft?",
+    "wochentag": "z. B. Montag, Dienstag",
+    "beginn": "z. B. 15:00",
+    "ende": "z. B. 16:00"
+  },
+  "FerienUndFeiertageDialog.tsx": {
+    "bezeichnung": "z. B. Sommerferien",
+    "startdatum": "Wann beginnt die Pause?",
+    "enddatum": "Wann endet die Pause?"
+  },
+  "ProbestundenBuchenDialog.tsx": {
+    "instrument": "Welches Instrument?",
+    "lehrkraft": "Welche Lehrkraft?",
+    "termin": "Wann findet die Probestunde statt?",
+    "schueler_vorname": "z. B. Mia",
+    "schueler_nachname": "z. B. Schneider",
+    "geburtsdatum": "Wann wurde der Schüler geboren?",
+    "bisher_gespielt": "Stücke, Dauer, Niveau",
+    "email": "z. B. mia@beispiel.de",
+    "erziehungsberechtigter_vorname": "z. B. Anna",
+    "erziehungsberechtigter_nachname": "z. B. Schneider"
+  }
+}
